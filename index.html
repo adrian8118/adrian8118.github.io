@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adrian Reyes | Electrical Engineering, UTSA</title>
+<meta name="claude:search" content="An electrical engineering student's portfolio website in navy and orange, with a headshot, project sections full of build photos, an experience timeline, skills and contact links. Visitors scroll projects such as an embedded phone exhibit, a jet engine build log and a data dashboard. Also known as a personal portfolio or GitHub Pages site.">
+<meta name="description" content="Portfolio of Adrian Reyes, electrical engineering student at UTSA: embedded C++/Qt software, a Bluetooth-controlled jet engine, electrical design and data tools.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230C2340'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-weight='700' font-size='14' text-anchor='middle' fill='%23F15A22'%3EAR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">Adrian Reyes</a>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="kicker">Electrical engineering, UTSA</p>
+        <h1>Adrian Reyes</h1>
+        <p class="lede">I write embedded software, build hardware, and make data tools that people on the floor actually use. I'm looking for engineering internships in embedded systems, power systems and electrical design.</p>
+        <div class="cta">
+          <a class="btn btn-fill" href="mailto:amreyes1824@gmail.com">Email me</a>
+          <a class="btn btn-line" href="https://www.linkedin.com/in/adrian-reyes">LinkedIn</a>
+          <a class="btn btn-line" href="https://github.com/adrian8118">GitHub</a>
+        </div>
+        <p class="email-text">amreyes1824@gmail.com · <a href="tel:+13615001824">(361) 500-1824</a></p>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/img/headshot.jpg" alt="Portrait of Adrian Reyes" width="800" height="800">
+      </div>
+    </div>
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>Degree</dt><dd>B.S. Electrical Engineering</dd></div>
+        <div><dt>Graduating</dt><dd>Spring 2028</dd></div>
+        <div><dt>GPA</dt><dd>3.57 / 4.00</dd></div>
+        <div><dt>Now</dt><dd>Embedded software at SAMSAT | Boeing Center at TechPort</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div id="projects">
+
+  <!-- STEMPhone -->
+  <section class="project band-white" aria-labelledby="p-stem">
+    <div class="wrap split">
+      <div class="p-text">
+        <p class="p-meta">SAMSAT | Boeing Center at TechPort · Oct 2026 to present</p>
+        <h2 id="p-stem">STEMPhone</h2>
+        <p class="p-lede">A giant, touchable smartphone exhibit for a STEM museum. I lead the software team that builds its apps in C++/Qt on Windows 11.</p>
+        <ul>
+          <li>Developing about 25 apps: educational quizzes, games, preset-message texting, and a live video-calling app that connects several STEMPhones across the museum.</li>
+          <li>Integrated the device camera with the software.</li>
+          <li>Work with the hardware team on mounting and assembly.</li>
+        </ul>
+        <ul class="chips" aria-label="Tools">
+          <li>C++</li><li>Qt</li><li>Windows 11</li><li>Camera integration</li><li>Team lead</li>
+        </ul>
+      </div>
+      <figure class="p-photo phone-photo">
+        <a class="zoom" href="assets/img/stemphone.jpg"><img src="assets/img/stemphone.jpg" alt="The STEMPhone exhibit's home screen with app icons for calculator, music, games, Morse code, SAMSAT quizzes, SAMSAT videos, IEEE, UTSA interns, donate and messages" width="975" height="1300" loading="lazy"></a>
+        <figcaption>The STEMPhone home screen running on the exhibit.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Jet engine -->
+  <section class="project band-navy" aria-labelledby="p-jet">
+    <div class="wrap">
+      <div class="split split-top">
+        <div class="p-text">
+          <p class="p-meta">UTSA · Jan 2025 to May 2025 · 3-person team</p>
+          <h2 id="p-jet">DIY remote-controlled jet engine</h2>
+          <p class="award">EPICS winner</p>
+          <p class="p-lede">A small-scale, butane-fueled jet engine whose compressor fan you can throttle in real time over Bluetooth.</p>
+          <ul>
+            <li>Did the thermodynamic analysis and modeled the parts in 3D CAD (Inventor), then 3D-printed the compressor shell.</li>
+            <li>Built an embedded control system that reads a potentiometer over Bluetooth and sets compressor fan RPM in real time.</li>
+            <li>Integrated regulated butane fuel delivery and ignition.</li>
+            <li>Got to a working prototype with stable airflow, validated through repeated bench tests, and won the UTSA EPICS (Engineering Projects in Community Service) award.</li>
+          </ul>
+          <ul class="chips" aria-label="Tools">
+            <li>Inventor</li><li>3D printing</li><li>Microcontroller</li><li>Bluetooth</li><li>Thermodynamics</li>
+          </ul>
+        </div>
+        <figure class="p-photo">
+          <a class="zoom" href="assets/img/jet-epics.jpg"><img src="assets/img/jet-epics.jpg" alt="Finished jet engine on its wooden test stand with control electronics, butane can and the EPICS winner certificate" width="1500" height="844" loading="lazy"></a>
+          <figcaption>Showcase day: the finished engine on its stand, next to the EPICS winner certificate.</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="log-h">Build log</h3>
+      <ol class="buildlog">
+        <li><a class="zoom" href="assets/img/jet-shell-cad.jpg"><img src="assets/img/jet-shell-cad.jpg" alt="Inventor model of the engine's compressor shell with dimensions" width="691" height="522" loading="lazy"></a><p>Modeled the shell in Inventor</p></li>
+        <li><a class="zoom" href="assets/img/jet-printed-shell.jpg"><img src="assets/img/jet-printed-shell.jpg" alt="3D-printed orange compressor shell with a blue intake ring and orange impeller" width="750" height="1000" loading="lazy"></a><p>3D-printed the compressor and impeller</p></li>
+        <li><a class="zoom" href="assets/img/jet-open-shell.jpg"><img src="assets/img/jet-open-shell.jpg" alt="Open compressor shell with the fan motor wired inside" width="750" height="1000" loading="lazy"></a><p>Mounted and wired the fan motor</p></li>
+        <li><a class="zoom" href="assets/img/jet-chamber-parts.jpg"><img src="assets/img/jet-chamber-parts.jpg" alt="Sheet-metal combustion chamber parts, including a perforated liner" width="562" height="1000" loading="lazy"></a><p>Cut and formed the combustion chamber</p></li>
+        <li><a class="zoom" href="assets/img/jet-brazing.jpg"><img src="assets/img/jet-brazing.jpg" alt="Engine parts on concrete with a fuel bottle, orange fuel line and ignition wiring" width="562" height="1000" loading="lazy"></a><p>Brazing, fuel line and ignition setup</p></li>
+        <li><a class="zoom" href="assets/img/jet-chamber.jpg"><img src="assets/img/jet-chamber.jpg" alt="Assembled combustion chamber held in hand, showing the perforated liner inside the cone" width="750" height="1000" loading="lazy"></a><p>Assembled the chamber and nozzle cone</p></li>
+        <li><a class="zoom" href="assets/img/jet-shell-exhaust.jpg"><img src="assets/img/jet-shell-exhaust.jpg" alt="Compressor shell joined to the metal combustion chamber and exhaust, with a spark plug" width="1200" height="675" loading="lazy"></a><p>Joined the compressor to the hot section</p></li>
+        <li><a class="zoom" href="assets/img/jet-assembled.jpg"><img src="assets/img/jet-assembled.jpg" alt="Fully assembled engine strapped to the test board with the motor driver and controller" width="675" height="1200" loading="lazy"></a><p>Mounted on the stand for bench tests</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Crane app -->
+  <section class="project band-sky" aria-labelledby="p-crane">
+    <div class="wrap">
+      <div class="split split-top">
+        <div class="p-text">
+          <p class="p-meta">Port of Corpus Christi · Jun 2025 to Aug 2025</p>
+          <h2 id="p-crane">Crane operator downtime app</h2>
+          <p class="p-lede">A real-time app that lets crane operators report downtime and crane status from wherever they are, feeding a live dashboard for leadership.</p>
+          <p class="note">The app itself is confidential to the Port of Corpus Christi, so it isn't shown here. The photos below show the reporting it fed.</p>
+          <ul>
+            <li>Built the app in Microsoft Power Apps, backed by SQL with centralized storage in Dataverse.</li>
+            <li>Automated the data processing in Python to feed a live Tableau dashboard of key KPIs for managers and directors.</li>
+            <li>Leadership uses the dashboard to spot downtime trends and make operating decisions.</li>
+          </ul>
+          <ol class="flow" aria-label="How the data moves">
+            <li><b>Operator report</b><span>Power Apps</span></li>
+            <li><b>Central data</b><span>Dataverse + SQL</span></li>
+            <li><b>Processing</b><span>Python</span></li>
+            <li><b>KPI dashboard</b><span>Tableau</span></li>
+          </ol>
+        </div>
+        <figure class="p-photo">
+          <a class="zoom" href="assets/img/crane-tableau.jpg"><img src="assets/img/crane-tableau.jpg" alt="Tableau dashboard titled Bulk Materials Terminal, Dock 1 Activity Report, with vessel tonnage over time, an activity overview donut chart and activity durations by vessel" width="1072" height="951" loading="lazy"></a>
+          <figcaption>The Tableau activity report for Dock 1.</figcaption>
+        </figure>
+      </div>
+      <div class="pair">
+        <figure><a class="zoom" href="assets/img/crane-log.jpg"><img src="assets/img/crane-log.jpg" alt="Downtime log table with issue type, time in, time out and total hours, above a bar chart of downtime by category" width="1083" height="1100" loading="lazy"></a><figcaption>Downtime log by issue type.</figcaption></figure>
+        <figure><a class="zoom" href="assets/img/crane-overview.jpg"><img src="assets/img/crane-overview.jpg" alt="Per-vessel activity overview donut charts showing operator and stevedore time" width="1100" height="980" loading="lazy"></a><figcaption>Activity breakdown for a single vessel.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- West Wing -->
+  <section class="project band-white" aria-labelledby="p-ww">
+    <div class="wrap split">
+      <div class="p-text">
+        <p class="p-meta">Schaeffler Motion Technologies · Jun 2026 to Jul 2026</p>
+        <h2 id="p-ww">West Wing electrical scope</h2>
+        <p class="p-lede">The electrical scope of work for a facility upgrade, covering equipment being moved into the plant's west wing.</p>
+        <p class="note">The drawings and layouts are confidential to Schaeffler, so the diagram here is my own simplified illustration.</p>
+        <ul>
+          <li>Coordinated the relocation of chillers, Thermotrons, condensers and workstations.</li>
+          <li>Drew the CAD electrical layouts.</li>
+          <li>Specified Starline busways and disconnects for equipment integration and installation.</li>
+        </ul>
+        <ul class="chips" aria-label="Tools">
+          <li>AutoCAD</li><li>Electrical layouts</li><li>Busway specification</li>
+        </ul>
+      </div>
+      <figure class="p-photo diagram">
+        <svg viewBox="0 0 360 260" role="img" aria-labelledby="ww-t">
+          <title id="ww-t">Simplified one-line idea of a busway feeding disconnects for a chiller, a Thermotron, a condenser and workstations</title>
+          <rect x="20" y="40" width="320" height="16" rx="3" class="bus"/>
+          <text x="180" y="28" class="t">Busway</text>
+          <g class="ln">
+            <path d="M60 56V100M140 56V100M220 56V100M300 56V100M60 134V170M140 134V170M220 134V170M300 134V170"/>
+            <rect x="46" y="100" width="28" height="34" rx="3"/><rect x="126" y="100" width="28" height="34" rx="3"/><rect x="206" y="100" width="28" height="34" rx="3"/><rect x="286" y="100" width="28" height="34" rx="3"/>
+            <path d="M54 126L66 108M134 126L146 108M214 126L226 108M294 126L306 108"/>
+          </g>
+          <text x="180" y="156" class="lbl">disconnects</text>
+          <g class="eq"><rect x="23" y="170" width="74" height="48" rx="6"/><rect x="103" y="170" width="74" height="48" rx="6"/><rect x="183" y="170" width="74" height="48" rx="6"/><rect x="263" y="170" width="74" height="48" rx="6"/></g>
+          <g class="eqt"><text x="60" y="198">Chiller</text><text x="140" y="198">Thermotron</text><text x="220" y="198">Condenser</text><text x="300" y="191">Work-</text><text x="300" y="205">stations</text></g>
+        </svg>
+        <figcaption>Simplified illustration of the busway-to-equipment layout.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Smaller builds -->
+  <section class="project band-sky" aria-labelledby="p-other">
+    <div class="wrap">
+      <div class="p-text wide-text">
+        <h2 id="p-other">Smaller builds and drawings</h2>
+        <p class="p-lede">A DIY household fan run from an ATmega328P board through an IBT-2 H-bridge motor driver, plus a set of AutoCAD drawings. I'm Autodesk AutoCAD Certified (2024).</p>
+      </div>
+      <div class="gallery">
+        <figure><a class="zoom" href="assets/img/fan-build.jpg"><img src="assets/img/fan-build.jpg" alt="DIY household fan: a 3D-printed blade on a DC motor and stand" width="288" height="326" loading="lazy"></a><figcaption>DIY household fan.</figcaption></figure>
+        <figure><a class="zoom" href="assets/img/fan-board.jpg"><img src="assets/img/fan-board.jpg" alt="ATmega328P development board wired to battery packs, a potentiometer board and a motor driver" width="750" height="1000" loading="lazy"></a><figcaption>ATmega328P control board.</figcaption></figure>
+        <figure><a class="zoom" href="assets/img/fan-driver.jpg"><img src="assets/img/fan-driver.jpg" alt="Close-up of the IBT-2 H-bridge motor driver with power and PWM wiring" width="750" height="1000" loading="lazy"></a><figcaption>IBT-2 H-bridge driver.</figcaption></figure>
+        <figure><a class="zoom" href="assets/img/cad-iso-bracket.jpg"><img src="assets/img/cad-iso-bracket.jpg" alt="Isometric AutoCAD drawing of two mounting brackets" width="574" height="373" loading="lazy"></a><figcaption>Isometric brackets.</figcaption></figure>
+        <figure><a class="zoom" href="assets/img/cad-keyway-hub.jpg"><img src="assets/img/cad-keyway-hub.jpg" alt="AutoCAD drawing of a hub with six slots and a keyway, dimensioned" width="382" height="284" loading="lazy"></a><figcaption>Hub with keyway.</figcaption></figure>
+        <figure><a class="zoom" href="assets/img/cad-flange.jpg"><img src="assets/img/cad-flange.jpg" alt="Multi-view AutoCAD drawing of a flange part with dimensions and angles" width="422" height="331" loading="lazy"></a><figcaption>Multi-view part drawing.</figcaption></figure>
+        <figure><a class="zoom" href="assets/img/cad-section.jpg"><img src="assets/img/cad-section.jpg" alt="AutoCAD drawing with A-A section views of a lever part" width="420" height="281" loading="lazy"></a><figcaption>Section views.</figcaption></figure>
+        <figure><a class="zoom" href="assets/img/cad-floor-plan.jpg"><img src="assets/img/cad-floor-plan.jpg" alt="AutoCAD master bath floor plan with dimensions and a title block" width="338" height="384" loading="lazy"></a><figcaption>Master bath floor plan.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <section id="experience" class="band-white" aria-labelledby="exp-h">
+    <div class="wrap">
+      <h2 id="exp-h" class="section-h">Experience</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">Oct 2026 to present</p>
+          <h3>R&amp;D Embedded Software Student Engineer</h3>
+          <p class="where">SAMSAT | Boeing Center at TechPort, San Antonio, TX</p>
+          <p>Lead the software team building interactive C++/Qt apps for the STEMPhone museum exhibit, and support hardware integration, mounting and assembly.</p>
+        </li>
+        <li>
+          <p class="when">Mar 2026 to Oct 2026</p>
+          <h3>Quality Engineer Intern</h3>
+          <p class="where">Schaeffler Group, Seguin, TX</p>
+          <p class="result"><strong>12+ days to under 48 hours</strong> of scrap processing time, contributing to over $1M in annual savings.</p>
+          <ul>
+            <li>Coordinated the IFC Scrap project with 50 to 100 people and a cross-functional team of quality engineers.</li>
+            <li>Led development and rollout of an automated scrap collection process, managing timelines and communication between production and engineering.</li>
+            <li>Queried, validated and analyzed manufacturing data in SQL to find production trends and support engineering decisions.</li>
+          </ul>
+        </li>
+        <li>
+          <p class="when">May 2025 to Feb 2026</p>
+          <h3>Automations Engineer</h3>
+          <p class="where">SWE Contracting, remote contract</p>
+          <p>Built custom automation workflows connected to relational databases to streamline customer web application processes and keep data consistent.</p>
+        </li>
+        <li>
+          <p class="when">Sep 2025 to Jan 2026</p>
+          <h3>Electronics Technician</h3>
+          <p class="where">USA Toy Factory, San Antonio, TX</p>
+          <p>Diagnosed, repaired and assembled electronic components with hands-on wiring, soldering and systematic troubleshooting in a production environment.</p>
+        </li>
+        <li>
+          <p class="when">Jun 2025 to Aug 2025</p>
+          <h3>IT Intern</h3>
+          <p class="where">Port of Corpus Christi, Corpus Christi, TX</p>
+          <ul>
+            <li>Built the <a href="#p-crane">crane operator downtime app</a>, a Power Apps and SQL tool crane operators use to report downtime and crane status remotely.</li>
+            <li>Connected the app to a live Tableau dashboard, with Python automating the data flow, so managers and directors see key KPIs and downtime trends as they happen.</li>
+          </ul>
+        </li>
+        <li>
+          <p class="when">Jun 2022 to Aug 2022</p>
+          <h3>Engineering Intern</h3>
+          <p class="where">TMISD school district</p>
+          <ul>
+            <li>Installed classroom technology end to end: Elmo document cameras, projectors, desktops and docking stations, including running cable through ceilings, drilling holes and connecting the cables.</li>
+            <li>Set up desktop domains for school computers.</li>
+            <li>Repaired broken laptop parts and handled wire management.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills" class="band-sky" aria-labelledby="skills-h">
+    <div class="wrap">
+      <h2 id="skills-h" class="section-h">Skills</h2>
+      <div class="skill-cols">
+        <div>
+          <h3>Software and data</h3>
+          <ul class="chips"><li>C++</li><li>Qt</li><li>Python</li><li>SQL</li><li>MATLAB</li><li>Power BI</li><li>Tableau</li><li>Power Apps</li><li>Dataverse</li><li>Data analysis</li></ul>
+        </div>
+        <div>
+          <h3>Design and hardware</h3>
+          <ul class="chips"><li>AutoCAD</li><li>Revit</li><li>Inventor</li><li>KiCad</li><li>ArcGIS</li><li>Embedded systems</li><li>PCB prototyping</li><li>Soldering</li><li>Circuit analysis</li><li>Power system design</li><li>Root-cause analysis</li></ul>
+        </div>
+        <div>
+          <h3>Certification and leadership</h3>
+          <ul class="chips"><li>Autodesk AutoCAD Certified (2024)</li><li>Co-founder, Made Engineering Students</li><li>EPICS winner</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <h2>Let's talk internships.</h2>
+      <p>I'm most interested in embedded systems and power systems. Email me, or call or text <a class="tel" href="tel:+13615001824">(361) 500-1824</a>.</p>
+    </div>
+    <div class="cta">
+      <a class="btn btn-fill" href="mailto:amreyes1824@gmail.com">amreyes1824@gmail.com</a>
+      <a class="btn btn-line" href="https://www.linkedin.com/in/adrian-reyes">LinkedIn</a>
+      <a class="btn btn-line" href="https://github.com/adrian8118">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Enlarged photo">
+  <img alt="">
+  <p class="lb-cap"></p>
+  <button type="button" class="lb-close" aria-label="Close">Close</button>
+</dialog>
+
+<script>
+{
+  const dlg = document.querySelector('.lightbox');
+  const big = dlg.querySelector('img');
+  const cap = dlg.querySelector('.lb-cap');
+  if (dlg.showModal) {
+    document.querySelectorAll('a.zoom').forEach(a => a.addEventListener('click', e => {
+      e.preventDefault();
+      const img = a.querySelector('img');
+      big.src = a.getAttribute('href');
+      big.alt = img.alt;
+      const fc = a.closest('figure, li')?.querySelector('figcaption, p');
+      cap.textContent = fc ? fc.textContent : img.alt;
+      dlg.showModal();
+    }));
+    dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  }
+}
+</script>
+</body>
+</html>
